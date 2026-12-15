@@ -8,7 +8,7 @@ A clean collection of Diploma CSE web technology practical programs organized ac
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-005FAD?style=flat-square)
 
-**Contents:** [Languages](#languages) · [Topics & Subtopics](#topics--subtopics) · [How to Run](#how-to-run)
+**Contents:** [Languages](#languages) · [Topics & Subtopics](#topics--subtopics) · [How to Run](#how-to-run) · [Sample Output](#sample-output)
 
 ## Languages
 
@@ -52,3 +52,10 @@ A clean collection of Diploma CSE web technology practical programs organized ac
 3. Open an `.html` file in a web browser (keep paired `.css`, `.js`, or image assets in the same folder).
 4. Ensure internet access is available for `jQuery/` examples using the jQuery CDN.
 5. Open `.xml` files in a browser or XML editor.
+
+## Sample Output
+
+- **HTML & CSS pages** render structured headings, forms, tables, colors, borders, and box layouts directly in the browser.
+- **JavaScript & jQuery demos** update DOM text, styles, counters, and toggle/fade panels on click or form input.
+- **Standalone `.js` utilities** print computed values such as array search indices, sorted scores, and date/math outputs to the console.
+- **XML files** display well-formed hierarchical student, course, noticeboard, and namespace records.
