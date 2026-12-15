@@ -4,11 +4,11 @@ Diploma-level HTML, CSS, JavaScript, jQuery, and XML practice examples organized
 
 ## Folder Layout and Working Files
 
-- `HTML/` — 26 topic folders covering basic tags, headings, lists, links, tables, images, forms, input elements, frames, `<iframe>`, semantic structure, and media tags.
-- `CSS/` — 14 topic folders covering inline/internal/external CSS, selectors, typography, colors, backgrounds, borders, box model, positioning, and display properties.
-- `JavaScript/` — 20 topic folders covering variables, functions, built-in objects (`Math`, `Date`, `String`, `Number`, `Boolean`), arrays, sorting/searching, and DOM interaction.
-- `jQuery/` — 25 topic folders covering jQuery setup, selectors, events, effects (`hide`/`show`, `fade`, `slide`, `animate`), DOM manipulation, chaining, and filtering.
-- `XML/` — 5 topic folders covering XML rules, document structure, declarations, DTD, and XML Schema (XSD).
+- `HTML/` — Main diploma practicals (`HelloWorld.html`, `BasicHTMLTags.html`, `AnchorTag.html`, `Lists.html`, `Tables.html`, `Forms.html`) plus preserved subfolder starters (`Basic-HTML-Tags/student-profile.html`, `HTML-Forms/feedback-form.html`).
+- `CSS/` — Main diploma practicals (`TextColor.html`, `BackgroundColor.html`, `Borders.html`, `SimpleBox.html`, `SelectorsDemo.html`) plus `Box-Properties/card-box-model.html` and `card-box-model.css`.
+- `JavaScript/` — Main diploma practicals (`HelloWorld.html`, `Addition.html`, `EvenOrOdd.html`, `Factorial.html`, `BasicFunctions.html`) plus `DOM-Methods/counter.html` and `counter.js`.
+- `jQuery/` — Main diploma practicals (`HideShow.html`, `ChangeText.html`, `ChangeColor.html`, `FadeSlideDemo.html`) plus `Event-Handling/toggle-note.html`.
+- `XML/` — Main diploma practicals (`StudentDetails.xml`, `BookDetails.xml`, `MultipleStudents.xml`) plus `XML-Document-Rules/student-record.xml`.
 
 ## How to Run and Check Locally
 
@@ -19,10 +19,10 @@ Diploma-level HTML, CSS, JavaScript, jQuery, and XML practice examples organized
   ```
 - **XML well-formedness check (via Python):**
   ```bash
-  python -c "import xml.etree.ElementTree as ET; ET.parse('XML/XML-Document-Rules/student-record.xml')"
+  python -c "import xml.etree.ElementTree as ET; ET.parse('XML/StudentDetails.xml')"
   ```
 
 ## Notes
 
-- All leaf topic folders across `HTML/`, `CSS/`, `JavaScript/`, `jQuery/`, and `XML/` contain standalone diploma-level examples.
-- Original starter files (`HTML/Basic-HTML-Tags/student-profile.html`, `HTML/HTML-Forms/feedback-form.html`, `CSS/Box-Properties/card-box-model.*`, `JavaScript/DOM-Methods/counter.*`, `jQuery/Event-Handling/toggle-note.html`, and `XML/XML-Document-Rules/student-record.xml`) are preserved intact.
+- Beginner Diploma CSE practical files live directly inside the main language folders (`HTML/`, `CSS/`, `JavaScript/`, `jQuery/`, `XML/`) without duplicating code across empty sub-topic placeholders.
+- Existing topic directories and original starter files are preserved intact.
