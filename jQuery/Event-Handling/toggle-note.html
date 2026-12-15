@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Toggle Example</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <h2>jQuery Click Event Example</h2>
+  <button id="toggleBtn" type="button">Show / Hide Note</button>
+  <p id="noteText">This paragraph is toggled using jQuery.</p>
+
+  <script>
+    $(document).ready(function () {
+      $("#toggleBtn").click(function () {
+        $("#noteText").toggle();
+      });
+    });
+  </script>
+</body>
+</html>
