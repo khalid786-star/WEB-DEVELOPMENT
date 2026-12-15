@@ -8,6 +8,8 @@ A clean collection of Diploma CSE web technology practical programs organized ac
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![XML](https://img.shields.io/badge/XML-005FAD?style=flat-square)
 
+**Contents:** [Languages](#languages) · [Topics & Subtopics](#topics--subtopics) · [How to Run](#how-to-run)
+
 ## Languages
 
 - HTML
