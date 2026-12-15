@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<college>
+  <student roll="60">
+    <name>Khalid</name>
+    <branch>CSE</branch>
+  </student>
+</college>
